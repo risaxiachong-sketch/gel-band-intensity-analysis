@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Analysis outputs generated from local gel images
+band_intensity_results_by_lane.csv
+band_intensity_summary_by_concentration.csv
+band_intensity_plot.png
+roi_debug_overlay.png
+解析結果/
